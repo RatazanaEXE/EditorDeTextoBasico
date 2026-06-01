@@ -24,7 +24,9 @@ public class Editor extends Application {
 
 
         salvar.setOnAction(e ->{
-           File arquivo =  seletorDeArquivo.showSaveDialog(palco);
+
+            seletorDeArquivo.setTitle("Salvar arquivo");
+            File arquivo =  seletorDeArquivo.showSaveDialog(palco);
 
             if (arquivo != null) {
                 try {
@@ -45,7 +47,8 @@ public class Editor extends Application {
 
         VBox layout = new VBox(10, campoEscrita, salvar);
 
-        Scene cena = new Scene(layout, 300, 200);
+        Scene cena = new Scene(layout, 800, 300);
+        cena.getStylesheets().add("estilo.css");
         palco.setTitle("Editor");
         palco.setScene(cena);
         palco.show();

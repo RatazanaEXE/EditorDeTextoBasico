@@ -1,0 +1,55 @@
+.root {
+    -fx-background-color: linear-gradient(to bottom, #1e1e2f, #2b2b45);
+    -fx-padding: 20;
+    -fx-spacing: 15;
+    -fx-font-family: "Arial";
+}
+
+/* Área de texto */
+.text-area {
+    -fx-background-color: #3b3b5c;
+    -fx-control-inner-background: #3b3b5c;
+    -fx-text-fill: white;
+    -fx-highlight-fill: #6c63ff;
+    -fx-highlight-text-fill: white;
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-border-color: #6c63ff;
+    -fx-padding: 10;
+    -fx-font-size: 14px;
+}
+
+/* Botão Salvar */
+.button {
+    -fx-background-color: #6c63ff;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 14;
+    -fx-padding: 10 20 10 20;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #857dff;
+}
+
+.button:pressed {
+    -fx-background-color: #5148d6;
+}
+
+/* Barra de rolagem */
+.scroll-bar:vertical,
+.scroll-bar:horizontal {
+    -fx-background-color: #2b2b45;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: #6c63ff;
+    -fx-background-radius: 10;
+}
+
+/* Cantinho entre as barras */
+.corner {
+    -fx-background-color: #2b2b45;
+}
